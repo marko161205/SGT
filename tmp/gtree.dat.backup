@@ -1,0 +1,13 @@
+# Copyright (C) 1994-2019 Synopsys Inc.
+# swbtree vcurrent
+
+# --- simulation flow
+sde sde "" {}
+IdVg sdevice "" {}
+sdevice sdevice "" {}
+# --- variables
+# --- scenarios and parameter specs
+# --- simulation tree
+0 1 0 {} {default} 0
+1 4 1 {} {default} 0
+2 2 4 {} {default} 0

@@ -1,0 +1,42 @@
+###########################################
+# Sentaurus Visual T-2022.03-SP2.
+# Tcl log file.
+#------------------------------------------
+# Date: Mar 16, 2026. 12:32:30.
+# Version: 33.0.7745337 (0.7745337)
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: l210.vlsilab.iiitdm.ac.in.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 3.10.0-1160.119.1.el7.x86_64.
+###########################################
+
+load_file /home/iiitdm/SGT/tmp/sgt_transfer.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> sgt_transfer
+load_file /home/iiitdm/SGT/tmp/sgt_transfer_min_des.tdr -fod
+create_plot -dataset sgt_transfer_min_des
+select_plots {Plot_sgt_transfer_min_des}
+#-> Plot_sgt_transfer_min_des
+#-> Plot_sgt_transfer_min_des
+#-> sgt_transfer_min_des
+set_plot_prop -plot {Plot_sgt_transfer_min_des} -ratio_xtoy 100
+#-> 0
+zoom_plot -plot Plot_sgt_transfer_min_des -reset
+set_plot_prop -plot {Plot_sgt_transfer_min_des} -ratio_xtoy 100
+#-> 0
+create_cutline -plot Plot_sgt_transfer_min_des -type x -at 45.4688
+#-> C1(sgt_transfer_min_des)
+create_plot -dataset C1(sgt_transfer_min_des) -1d
+select_plots {Plot_C1(sgt_transfer_min_des)}
+#-> Plot_C1(sgt_transfer_min_des)
+#-> Plot_C1(sgt_transfer_min_des)
+zoom_plot -plot Plot_C1(sgt_transfer_min_des) -factor 1.1
+create_curve -axisX Y -axisY NewtonStepHDensityUpdate -dataset {C1(sgt_transfer_min_des)} -plot Plot_C1(sgt_transfer_min_des)
+#-> Curve_1
+zoom_plot -plot Plot_C1(sgt_transfer_min_des) -reset
+exit 0
+ 

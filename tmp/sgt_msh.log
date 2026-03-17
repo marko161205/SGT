@@ -1,0 +1,76 @@
+****************************************************************************
+***                            Sentaurus Mesh                            ***
+***                        Version T-2022.03-SP2                         ***
+***                      (0.7745337, x86_64, Linux)                      ***
+***                                                                      ***
+***                       Copyright (C) 2005-2022                        ***
+***                            Synopsys, Inc.                            ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+Compiled Fri Aug  5 13:12:10 PDT 2022 on: swe-vm-kcr-tcad01
+Running on: l210.vlsilab.iiitdm.ac.in
+Hardware type: x86_64
+OS name: Linux
+OS release: 3.10.0-1160.119.1.el7.x86_64
+OS version: #1 SMP Tue Jun 4 14:43:51 UTC 2024
+Process ID: 12768
+
+Flags used: -a -c boxmethod
+
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  56647 (tree) + 5963 (boundary)
+
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (60600 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+   60001 points.
+  117730 elements.
+       9 regions.
+Max. connectivity = 7 located at (234.023;0.07875)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   33  .   .   .   .   .   .   .   .   66      .                         
+---------------------------------------------------------------------------------
+minAngle: 0.0226796  maxAngle: 108.091
+nVerts = 60001  nTris = 117730  nMats = 6
+max connectivity (tris per node): 7
+bmin: -0 -0
+bmax: 480 0.315
+min edgeLength: 0.000126953  [near (234.023 0.204937)]
+min volume: 6.19888e-07  max volume: 0.00922852  Total volume: 147.75
+bbox  volume: 151.2
+Are all boundaries on bbox? false
+=================================================================================
+
+Smallest region: Region_Drain_Electrode  Total volume: 2.35
+Interpolating data...done.
+done.
+Saving file sgt_msh.tdr...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:      5.68s       100%
+                       Rate of #Vertices:  1.06e+04
+                          Rate of #Edges:  2.22e+04
+                          Rate of #Faces:  2.07e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+

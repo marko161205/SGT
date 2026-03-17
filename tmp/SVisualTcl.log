@@ -1,0 +1,28 @@
+###########################################
+# Sentaurus Visual T-2022.03-SP2.
+# Tcl log file.
+#------------------------------------------
+# Date: Mar 16, 2026. 14:54:23.
+# Version: 33.0.7745337 (0.7745337)
+# Mode: Interactive (GUI).
+# Mesa: enabled.
+# Hostname: l210.vlsilab.iiitdm.ac.in.
+# Machine: Linux, x86_64, x86_64.
+# Kernel: 3.10.0-1160.119.1.el7.x86_64.
+###########################################
+
+load_file /home/iiitdm/SGT/tmp/Transfer_Curve_sgt_transfer.plt
+create_plot -1d
+select_plots {Plot_1}
+#-> Plot_1
+#-> Plot_1
+#-> Transfer_Curve_sgt_transfer
+create_curve -axisX {gate InnerVoltage} -axisY {drain TotalCurrent} -dataset {Transfer_Curve_sgt_transfer} -plot Plot_1
+#-> Curve_1
+set_axis_prop -plot Plot_1 -axis y -type log
+#-> 0
+set_legend_prop -plot Plot_1 -position {0.480558 0.573388}
+#-> 0
+zoom_plot -plot Plot_1 -window {-1.4685 1.13007e-15 31.4985 9.82958e-08}
+exit 0
+ 

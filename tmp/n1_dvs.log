@@ -1,0 +1,95 @@
+Evaluating file n1_dvs.cmd
+---> (define L_channel 10.0)
+L_channel
+---> (define t_ox 0.085)
+t_ox
+---> (define t_channel 0.02)
+t_channel
+---> (define t_gate 0.1)
+t_gate
+---> (define SC_overlap 210.0)
+SC_overlap
+---> (define t_DrainElectrode 0.01)
+t_DrainElectrode
+---> (define t_Source 0.1)
+t_Source
+---> (define L (+ 50.0 (+ L_channel (* 2.0 SC_overlap))))
+L
+---> (define Y_gate_top t_gate)
+Y_gate_top
+---> (define Y_ox_top (+ Y_gate_top t_ox))
+Y_ox_top
+---> (define Y_channel_top (+ Y_ox_top t_channel))
+Y_channel_top
+---> (define Y_source_top (+ Y_channel_top t_Source))
+Y_source_top
+---> (define Y_drain_top (+ Y_source_top t_DrainElectrode))
+Y_drain_top
+---> (sdegeo:create-rectangle (position 0 0 0) (position L Y_gate_top 0) Silicon Region_Gate)
+#[body 5 1]
+---> (sdegeo:create-rectangle (position 0 Y_gate_top 0) (position L Y_ox_top 0) SiO2 Region_Insulator)
+#[body 6 1]
+---> (sdegeo:create-rectangle (position 0 Y_ox_top 0) (position L Y_channel_top 0) OxideAsSemiconductor Region_Channel)
+#[body 7 1]
+---> (sdegeo:create-rectangle (position 0 Y_channel_top 0) (position (+ 25 SC_overlap) Y_source_top 0) Platinum Region_Source)
+#[body 8 1]
+---> (sdegeo:create-rectangle (position (- L (+ 25 SC_overlap)) Y_channel_top 0) (position L Y_source_top 0) Titanium Region_Drain)
+#[body 9 1]
+---> (sdegeo:create-rectangle (position (- L (+ 25 SC_overlap)) Y_source_top 0) (position L Y_drain_top 0) Platinum Region_Drain_Electrode)
+#[body 10 1]
+---> (sdedr:define-constant-profile Profile_Gate_Doping BoronActiveConcentration 1e+20)
+#t
+---> (sdedr:define-constant-profile-region Place_Gate_Doping Profile_Gate_Doping Region_Gate)
+#t
+---> (sdegeo:define-contact-set gate 4.0 (color:rgb 0 1 0) ##)
+()
+---> (sdegeo:define-2d-contact (find-edge-id (position (/ L 2.0) 0 0)) gate)
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+---> (sdegeo:define-contact-set source 4.0 (color:rgb 1 0 0) ##)
+()
+---> (sdegeo:define-2d-contact (find-edge-id (position (/ (+ 25.0 SC_overlap) 2.0) Y_source_top 0)) source)
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+---> (sdegeo:define-contact-set drain 4.0 (color:rgb 0 0 1) ##)
+()
+---> (sdegeo:define-2d-contact (find-edge-id (position (- L (/ (+ 25.0 SC_overlap) 2.0)) Y_drain_top 0)) drain)
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+---> (sdedr:define-refeval-window RefEval_Global Rectangle (position 0 0 0) (position L Y_drain_top 0))
+#[body 37 1]
+---> (sdedr:define-refinement-size RefSize_Global 10.0 0.05 0.0 2.0 0.02 0.0)
+#t
+---> (sdedr:define-refinement-placement Place_Global RefSize_Global RefEval_Global)
+#t
+---> (sdedr:define-refeval-window RefEval_Accum Rectangle (position 0 (- Y_ox_top 0.005) 0) (position L (+ Y_ox_top 0.005) 0))
+#[body 38 1]
+---> (sdedr:define-refinement-size RefSize_Accum 0.5 0.001 0.0 0.1 0.0005 0.0)
+#t
+---> (sdedr:define-refinement-placement Place_Accum RefSize_Accum RefEval_Accum)
+#t
+---> (define Source_Inner_X (+ 25.0 SC_overlap))
+Source_Inner_X
+---> (sdedr:define-refeval-window RefEval_Schottky Rectangle (position (- Source_Inner_X 1.0) Y_ox_top 0) (position (+ Source_Inner_X 1.0) Y_channel_top 0))
+#[body 39 1]
+---> (sdedr:define-refinement-size RefSize_Schottky 0.05 0.001 0.0 0.01 0.0005 0.0)
+#t
+---> (sdedr:define-refinement-placement Place_Schottky RefSize_Schottky RefEval_Schottky)
+#t
+---> (sdedr:define-refinement-size RefSize_Channel 2.0 0.002 0.0 0.5 0.001 0.0)
+#t
+---> (sdedr:define-refinement-region Place_Channel RefSize_Channel Region_Channel)
+#t
+---> (sde:build-mesh snmesh -a -c boxmethod sgt_msh)
+#t
+---> #[end-of-file]
+"************************************************************************"
+"Sentaurus Structure Editor Obsolete commands"
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+"Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact."
+"************************************************************************"
+"************************************************************************"
+"Sentaurus Structure Editor "
+"Start Time:    Wed Mar 11 13:45:34 2026"
+"End   Time:    Wed Mar 11 13:45:43 2026"
+"Total Execution Time (sec):    9"
+"Total System calls Time (sec): 0"
+"************************************************************************"

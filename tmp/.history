@@ -1,0 +1,141 @@
+17:04:41 Mar 09 2026 <tmp> submitted to the batch system
+17:04:41 Mar 09 2026 <tmp> failed: nok
+17:45:41 Mar 09 2026 <tmp> submitted to the batch system
+17:45:41 Mar 09 2026 <tmp> failed: nok
+18:10:49 Mar 09 2026 <tmp> submitted to the batch system
+18:10:49 Mar 09 2026 <tmp> failed: nok
+18:18:12 Mar 09 2026 <tmp> submitted to the batch system
+18:18:13 Mar 09 2026 <tmp> failed: nok
+18:18:51 Mar 09 2026 <tmp> submitted to the batch system
+18:18:51 Mar 09 2026 <tmp> failed: nok
+18:23:25 Mar 09 2026 <tmp> submitted to the batch system
+18:23:26 Mar 09 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -l n1_dvs.cmd"
+18:35:20 Mar 09 2026 --- job 1 <sde> exited abnormally: exit()
+18:35:22 Mar 09 2026 <tmp> failed
+18:36:49 Mar 09 2026 <tmp> submitted to the batch system
+18:36:50 Mar 09 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -e -l n1_dvs.cmd"
+18:36:55 Mar 09 2026 --- job 1 <sde> exited abnormally: exit()
+18:36:57 Mar 09 2026 <tmp> failed
+18:38:09 Mar 09 2026 <tmp> submitted to the batch system
+18:38:09 Mar 09 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -e -l n1_dvs.cmd"
+18:38:14 Mar 09 2026 --- job 1 <sde> exited abnormally: exit()
+18:38:16 Mar 09 2026 <tmp> failed
+18:49:12 Mar 09 2026 <tmp> submitted to the batch system
+18:49:12 Mar 09 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -e -l n1_dvs.cmd"
+18:49:22 Mar 09 2026 --- job 1 <sde> exited abnormally: exit()
+18:49:24 Mar 09 2026 <tmp> failed
+07:24:52 Mar 11 2026 <tmp> submitted to the batch system
+07:24:53 Mar 11 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -e -l n1_dvs.cmd"
+07:25:04 Mar 11 2026 +++ job 1 <sde> done: exit(0)
+07:25:06 Mar 11 2026 <tmp> done (14 sec)
+07:28:00 Mar 11 2026 <tmp> submitted to the batch system
+07:28:00 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+07:28:02 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+07:28:05 Mar 11 2026 <tmp> failed
+07:36:56 Mar 11 2026 <tmp> submitted to the batch system
+07:36:56 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+07:36:59 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+07:37:02 Mar 11 2026 <tmp> failed
+10:44:09 Mar 11 2026 <tmp> submitted to the batch system
+10:44:10 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+10:44:13 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+10:44:15 Mar 11 2026 <tmp> failed
+10:47:13 Mar 11 2026 <tmp> submitted to the batch system
+10:47:14 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+10:47:17 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+10:47:19 Mar 11 2026 <tmp> failed
+10:54:50 Mar 11 2026 <tmp> submitted to the batch system
+10:54:51 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+10:54:56 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+10:54:58 Mar 11 2026 <tmp> failed
+10:56:25 Mar 11 2026 <tmp> submitted to the batch system
+10:56:25 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+10:56:30 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+10:56:32 Mar 11 2026 <tmp> failed
+12:32:09 Mar 11 2026 <tmp> submitted to the batch system
+12:32:10 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+12:32:15 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+12:32:18 Mar 11 2026 <tmp> failed
+12:49:34 Mar 11 2026 <tmp> submitted to the batch system
+12:49:34 Mar 11 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -e -l n1_dvs.cmd"
+12:49:49 Mar 11 2026 +++ job 1 <sde> done: exit(0)
+12:49:53 Mar 11 2026 <tmp> done (19 sec)
+12:50:15 Mar 11 2026 <tmp> submitted to the batch system
+12:50:15 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+12:50:21 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+12:50:23 Mar 11 2026 <tmp> failed
+13:22:03 Mar 11 2026 <tmp> submitted to the batch system
+13:22:03 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:22:06 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+13:22:08 Mar 11 2026 <tmp> failed
+13:25:16 Mar 11 2026 <tmp> submitted to the batch system
+13:25:16 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:25:21 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+13:25:23 Mar 11 2026 <tmp> failed
+13:36:16 Mar 11 2026 <tmp> submitted to the batch system
+13:36:16 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:36:22 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+13:36:24 Mar 11 2026 <tmp> failed
+13:37:32 Mar 11 2026 <tmp> submitted to the batch system
+13:37:33 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:37:39 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+13:37:41 Mar 11 2026 <tmp> failed
+13:41:03 Mar 11 2026 <tmp> submitted to the batch system
+13:41:03 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:41:09 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+13:41:11 Mar 11 2026 <tmp> failed
+13:41:41 Mar 11 2026 <tmp> submitted to the batch system
+13:41:42 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:41:48 Mar 11 2026 --- job 2 <sdevice> exited abnormally: exit()
+13:41:50 Mar 11 2026 <tmp> failed
+13:45:31 Mar 11 2026 <tmp> submitted to the batch system
+13:45:32 Mar 11 2026     job 1 <sde> started on host 'l210.vlsilab.iiitdm.ac.in': "sde -e -l n1_dvs.cmd"
+13:45:44 Mar 11 2026 +++ job 1 <sde> done: exit(0)
+13:45:47 Mar 11 2026 <tmp> done (16 sec)
+13:46:05 Mar 11 2026 <tmp> submitted to the batch system
+13:46:06 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+13:56:29 Mar 11 2026 +++ job 2 <sdevice> done: exit(0)
+13:56:32 Mar 11 2026 <tmp> done (627 sec)
+14:44:01 Mar 11 2026 <tmp> submitted to the batch system
+14:44:01 Mar 11 2026     job 3 <svisual> started on host 'l210.vlsilab.iiitdm.ac.in': "svisual --threads 1 --max_threads 1  n3_vis.tcl"
+15:10:04 Mar 11 2026 +++ job 3 <svisual> done: exit(0)
+15:10:06 Mar 11 2026 <tmp> done (1565 sec)
+15:20:18 Mar 11 2026 <tmp> submitted to the batch system
+15:20:18 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+16:56:23 Mar 11 2026 <tmp> done (5765 sec)
+17:02:06 Mar 11 2026 <tmp> submitted to the batch system
+17:02:06 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+17:19:05 Mar 11 2026 +++ job 2 <sdevice> done: exit(0)
+17:19:07 Mar 11 2026 <tmp> done (1021 sec)
+17:24:53 Mar 11 2026 <tmp> submitted to the batch system
+17:24:54 Mar 11 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+17:41:52 Mar 11 2026 +++ job 2 <sdevice> done: exit(0)
+17:41:54 Mar 11 2026 <tmp> done (1021 sec)
+11:45:14 Mar 12 2026 <tmp> submitted to the batch system
+11:45:15 Mar 12 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+12:02:12 Mar 12 2026 +++ job 2 <sdevice> done: exit(0)
+12:02:14 Mar 12 2026 <tmp> done (1020 sec)
+20:43:52 Mar 12 2026 <tmp> submitted to the batch system
+20:43:53 Mar 12 2026     job 4 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp4_des.cmd"
+20:44:29 Mar 12 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+21:08:32 Mar 12 2026 +++ job 2 <sdevice> done: exit(0)
+01:15:41 Mar 13 2026 +++ job 4 <sdevice> done: exit(0)
+01:15:43 Mar 13 2026 <tmp> done (16311 sec)
+09:50:02 Mar 16 2026 <tmp> submitted to the batch system
+09:50:02 Mar 16 2026 <tmp> failed: nok
+09:51:25 Mar 16 2026 <tmp> submitted to the batch system
+09:51:25 Mar 16 2026 <tmp> failed: nok
+09:53:00 Mar 16 2026 <tmp> submitted to the batch system
+09:53:00 Mar 16 2026 <tmp> failed: nok
+09:54:42 Mar 16 2026 <tmp> submitted to the batch system
+09:54:43 Mar 16 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+09:54:45 Mar 16 2026 --- job 2 <sdevice> exited abnormally: exit()
+09:54:48 Mar 16 2026 <tmp> failed
+11:51:58 Mar 16 2026 <tmp> submitted to the batch system
+11:51:59 Mar 16 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+12:16:53 Mar 16 2026 +++ job 2 <sdevice> done: exit(0)
+12:16:56 Mar 16 2026 <tmp> done (1498 sec)
+14:22:40 Mar 16 2026 <tmp> submitted to the batch system
+14:22:40 Mar 16 2026     job 4 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp4_des.cmd"
+14:22:59 Mar 16 2026     job 2 <sdevice> started on host 'l210.vlsilab.iiitdm.ac.in': "sdevice --max_threads 1  pp2_des.cmd"
+14:49:23 Mar 16 2026 +++ job 2 <sdevice> done: exit(0)

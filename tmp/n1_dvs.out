@@ -1,0 +1,208 @@
+****************************************************************************
+***                      Sentaurus Structure Editor                      ***
+***                        Version T-2022.03-SP2                         ***
+***                      (0.7745337, x86_64, Linux)                      ***
+***                                                                      ***
+***               Copyright (C) 1994-2022 Synopsys, Inc.                 ***
+***        Portions of this software are owned by Spatial Corp.          ***
+***            Copyright (C) 1986-2022. All Rights Reserved.             ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+Compiled Fri Aug  5 13:04:55 PDT 2022 on: swe-vm-kcr-tcad01
+Running on: l210.vlsilab.iiitdm.ac.in
+Hardware type: x86_64
+OS name: Linux
+OS release: 3.10.0-1160.119.1.el7.x86_64
+OS version: #1 SMP Tue Jun 4 14:43:51 UTC 2024
+Process ID: 12726
+
+version #3 done.
+Evaluating file n1_dvs.cmd
+
+---> (define L_channel 10.0)
+
+---> (define t_ox 0.085)
+
+---> (define t_channel 0.02)
+
+---> (define t_gate 0.1)
+
+---> (define SC_overlap 210.0)
+
+---> (define t_DrainElectrode 0.01)
+
+---> (define t_Source 0.1)
+
+---> (define L (+ 50.0 (+ L_channel (* 2.0 SC_overlap))))
+
+---> (define Y_gate_top t_gate)
+
+---> (define Y_ox_top (+ Y_gate_top t_ox))
+
+---> (define Y_channel_top (+ Y_ox_top t_channel))
+
+---> (define Y_source_top (+ Y_channel_top t_Source))
+
+---> (define Y_drain_top (+ Y_source_top t_DrainElectrode))
+
+---> (sdegeo:create-rectangle (position 0 0 0) (position L Y_gate_top 0) Silicon Region_Gate)
+
+---> (sdegeo:create-rectangle (position 0 Y_gate_top 0) (position L Y_ox_top 0) SiO2 Region_Insulator)
+
+---> (sdegeo:create-rectangle (position 0 Y_ox_top 0) (position L Y_channel_top 0) OxideAsSemiconductor Region_Channel)
+
+---> (sdegeo:create-rectangle (position 0 Y_channel_top 0) (position (+ 25 SC_overlap) Y_source_top 0) Platinum Region_Source)
+
+---> (sdegeo:create-rectangle (position (- L (+ 25 SC_overlap)) Y_channel_top 0) (position L Y_source_top 0) Titanium Region_Drain)
+
+---> (sdegeo:create-rectangle (position (- L (+ 25 SC_overlap)) Y_source_top 0) (position L Y_drain_top 0) Platinum Region_Drain_Electrode)
+
+---> (sdedr:define-constant-profile Profile_Gate_Doping BoronActiveConcentration 1e+20)
+
+---> (sdedr:define-constant-profile-region Place_Gate_Doping Profile_Gate_Doping Region_Gate)
+
+---> (sdegeo:define-contact-set gate 4.0 (color:rgb 0 1 0) ##)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position (/ L 2.0) 0 0)) gate)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdegeo:define-contact-set source 4.0 (color:rgb 1 0 0) ##)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position (/ (+ 25.0 SC_overlap) 2.0) Y_source_top 0)) source)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdegeo:define-contact-set drain 4.0 (color:rgb 0 0 1) ##)
+
+---> (sdegeo:define-2d-contact (find-edge-id (position (- L (/ (+ 25.0 SC_overlap) 2.0)) Y_drain_top 0)) drain)
+
+Obsolete Scheme command: sdegeo:define-2d-contact. Please update your input script and replace it with sdegeo:set-contact.
+---> (sdedr:define-refeval-window RefEval_Global Rectangle (position 0 0 0) (position L Y_drain_top 0))
+
+---> (sdedr:define-refinement-size RefSize_Global 10.0 0.05 0.0 2.0 0.02 0.0)
+
+---> (sdedr:define-refinement-placement Place_Global RefSize_Global RefEval_Global)
+
+---> (sdedr:define-refeval-window RefEval_Accum Rectangle (position 0 (- Y_ox_top 0.005) 0) (position L (+ Y_ox_top 0.005) 0))
+
+---> (sdedr:define-refinement-size RefSize_Accum 0.5 0.001 0.0 0.1 0.0005 0.0)
+
+---> (sdedr:define-refinement-placement Place_Accum RefSize_Accum RefEval_Accum)
+
+---> (define Source_Inner_X (+ 25.0 SC_overlap))
+
+---> (sdedr:define-refeval-window RefEval_Schottky Rectangle (position (- Source_Inner_X 1.0) Y_ox_top 0) (position (+ Source_Inner_X 1.0) Y_channel_top 0))
+
+---> (sdedr:define-refinement-size RefSize_Schottky 0.05 0.001 0.0 0.01 0.0005 0.0)
+
+---> (sdedr:define-refinement-placement Place_Schottky RefSize_Schottky RefEval_Schottky)
+
+---> (sdedr:define-refinement-size RefSize_Channel 2.0 0.002 0.0 0.5 0.001 0.0)
+
+---> (sdedr:define-refinement-region Place_Channel RefSize_Channel Region_Channel)
+
+---> (sde:build-mesh snmesh -a -c boxmethod sgt_msh)
+
+****************************************************************************
+***                            Sentaurus Mesh                            ***
+***                        Version T-2022.03-SP2                         ***
+***                      (0.7745337, x86_64, Linux)                      ***
+***                                                                      ***
+***                       Copyright (C) 2005-2022                        ***
+***                            Synopsys, Inc.                            ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+Compiled Fri Aug  5 13:12:10 PDT 2022 on: swe-vm-kcr-tcad01
+Running on: l210.vlsilab.iiitdm.ac.in
+Hardware type: x86_64
+OS name: Linux
+OS release: 3.10.0-1160.119.1.el7.x86_64
+OS version: #1 SMP Tue Jun 4 14:43:51 UTC 2024
+Process ID: 12768
+
+Flags used: -a -c boxmethod
+
+** Generating 2d grid **
+
+Creating binary tree...done.
+Imprinting binary tree on the boundary...done.
+Optimizing boundary nodes...done.
+
+Number of vertices after binary tree generation : 
+  56647 (tree) + 5963 (boundary)
+
+
+=================================  brep2d quality  =====================================
+minAngle: 90  [near (245 0.205)] at region=Region_Drain
+nVerts = 5963  nTris = 5968  nRegs = 9
+bmin: -0 -0
+bmax: 480 0.315
+min area: 0.000185547  max area: 0.46875  min edge length : 0.000185547
+total area  : 2625.83 interface area: 1665
+total volume: 129.5
+Conformal? true
+Are all boundaries on bbox? false
+==================================================================================
+** Delaunizing the mesh **
+
+Creating delaunizer input...done.
+Solving edges...done 
+Optimizing elements...done. (60600 vertices)
+Fixing diagonals...done.
+
+The final mesh has: 
+   60001 points.
+  117730 elements.
+       9 regions.
+Max. connectivity = 7 located at (234.023;0.07875)
+
+
+==============================  tri-grid quality  ================================
+    0  10  20  30  40  50  60  70  80  90 100 110 120 130 140 150 160 170 180
+ %   33  .   .   .   .   .   .   .   .   66      .                         
+---------------------------------------------------------------------------------
+minAngle: 0.0226796  maxAngle: 108.091
+nVerts = 60001  nTris = 117730  nMats = 6
+max connectivity (tris per node): 7
+bmin: -0 -0
+bmax: 480 0.315
+min edgeLength: 0.000126953  [near (234.023 0.204937)]
+min volume: 6.19888e-07  max volume: 0.00922852  Total volume: 147.75
+bbox  volume: 151.2
+Are all boundaries on bbox? false
+=================================================================================
+
+Smallest region: Region_Drain_Electrode  Total volume: 2.35
+Interpolating data...done.
+done.
+Saving file sgt_msh.tdr...done.
+
+===============================  Timer Report===================================
+              Total Mesh Generation Time:      5.68s       100%
+                       Rate of #Vertices:  1.06e+04
+                          Rate of #Edges:  2.22e+04
+                          Rate of #Faces:  2.07e+04
+                       Rate of #Elements:         0
+
+                            Time Covered:         0s         0%
+
+
+"Meshing successful"
+---> #[end-of-file]
+
+"************************************************************************"
+"Sentaurus Structure Editor "
+"Start Time:    Wed Mar 11 13:45:34 2026"
+"End   Time:    Wed Mar 11 13:45:43 2026"
+"Total Execution Time (sec):    9"
+"Total System calls Time (sec): 0"
+"************************************************************************"

@@ -1,0 +1,117 @@
+;;
+;; (journal:on "/home/iiitdm/SGT/tmp/sgt.jrl")
+;; "/home/iiitdm/SGT/tmp/sgt.jrl"
+(sdegeo:set-auto-region-naming OFF)
+;; #t
+(bound? 'Gate)
+;; #f
+(sdegeo:create-rectangle (position 0 0 0)  (position 450 100 0) "Silicon" "Gate")
+;; #[body 5 1]
+(sde:set-default-material "SiO2")
+;; "Silicon"
+(bound? 'Oxide)
+;; #f
+(sdegeo:create-rectangle (position 0 100 0)  (position 450 0.085 0) "SiO2" "Oxide")
+;; #[body 6 1]
+(roll)
+;; -1
+(bound? 'Oxide)
+;; #f
+(sdegeo:create-rectangle (position 0 100 0)  (position 450 100.085 0) "SiO2" "Oxide")
+;; #[body 7 1]
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; -1
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
+(roll)
+;; 0
